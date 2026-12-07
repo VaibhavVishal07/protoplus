@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Proto+ — open AI-built prototypes full screen, with no browser bars" width="100%">
+  <img src="assets/banner.png" alt="Proto+ — open AI-built prototypes full screen, like a real app" width="100%">
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 You built the prototype with Claude, v0, Lovable, Figma Make or plain code, and it lives on Vercel or GitHub Pages. Then you open it on your phone, and the browser's address bar and toolbar take over the top and bottom of the screen. It stops feeling like the app you designed.
 
-**Proto+ opens the link full screen, edge to edge, with nothing in the way.** It's built for designers and developers who test web prototypes on a real phone.
+**Proto+ opens the link full screen, edge to edge, so it looks and feels like the real app.** It's built for designers and developers who test web prototypes on a real phone.
 
 <p align="center">
   <img src="assets/screens.png" alt="Proto+ screenshots: Safari bars versus Proto+ full screen, pasting a link, importing a zip, the floating button, the library" width="100%">
