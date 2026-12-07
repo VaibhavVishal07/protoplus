@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#iphone"><img src="assets/btn-iphone.png" alt="Get it on iPhone (TestFlight beta)" width="270"></a>
+  <a href="https://testflight.apple.com/join/R9ez88me"><img src="assets/btn-iphone.png" alt="Get it on iPhone (TestFlight beta)" width="270"></a>
   &nbsp;
   <a href="https://github.com/VaibhavVishal07/protoplus/releases/latest/download/ProtoPlus.apk"><img src="assets/btn-android.png" alt="Get it on Android (APK)" width="270"></a>
 </p>
@@ -27,7 +27,12 @@ You built the prototype with Claude, v0, Lovable, Figma Make or plain code, and 
 
 ### iPhone
 
-Proto+ is in beta on TestFlight while App Store review finishes. Install [TestFlight](https://apps.apple.com/app/testflight/id899247664), then open the invite link. *(Link coming soon.)*
+Proto+ is in beta on TestFlight while App Store review finishes.
+
+1. Install [TestFlight](https://apps.apple.com/app/testflight/id899247664) from the App Store.
+2. Open **[testflight.apple.com/join/R9ez88me](https://testflight.apple.com/join/R9ez88me)** on your iPhone and tap Accept, then Install.
+
+iOS 26 or later.
 
 ### Android
 
