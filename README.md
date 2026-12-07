@@ -12,10 +12,6 @@ You built the prototype with Claude, v0, Lovable, Figma Make or plain code, and 
 
 **Proto+ opens the link full screen, edge to edge, so it looks and feels like the real app.** It's built for designers and developers who test web prototypes on a real phone.
 
-<p align="center">
-  <img src="assets/screens.png" alt="Proto+ screenshots: Safari bars versus Proto+ full screen, pasting a link, importing a zip, the floating button, the library" width="100%">
-</p>
-
 ## What it does
 
 - **Any link.** Deploy previews, GitHub Pages, staging, or a dev server on your laptop like `http://192.168.1.20:5173`.
